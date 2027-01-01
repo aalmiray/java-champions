@@ -50,3 +50,11 @@ body {
 /*code {
   font-size: 80%;
 }*/
+
+/* Let wide tables scroll on their own on small screens */
+@media (max-width: 767px) {
+  table.tableblock {
+    display: block;
+    overflow-x: auto;
+  }
+}
